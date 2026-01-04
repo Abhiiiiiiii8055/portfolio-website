@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Contact | Abhi</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav>
+      <h2 class="logo">Abhi</h2>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+
+    <section class="contact-section">
+      <!-- MAIN HEADING -->
+      <div class="">
+        <h1>Contact Me</h1>
+      </div>
+
+      <!-- CONTACT CARDS -->
+      <div class="contact-cards">
+        <a
+          class="contact-card"
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=abhig1552@gmail.com"
+          target="_blank"
+        >
+          <img src="assets/icons/email.svg" alt="Email" />
+          <span>Email</span>
+        </a>
+
+        <a
+          class="contact-card"
+          href="https://github.com/Abhiiiiiiii8055"
+          target="_blank"
+        >
+          <img src="gtihub.png" alt="GitHub" style="width: 20px" />
+          <span style="margin-bottom: 5px">GitHub</span>
+        </a>
+
+        <a
+          class="contact-card"
+          href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/"
+          target="_blank"
+        >
+          <img src="assets/icons/linkedin.svg" alt="LinkedIn" />
+          <span>LinkedIn</span>
+        </a>
+
+        <div class="contact-card">📍 <span>India</span></div>
+      </div>
+
+      <!-- AVAILABILITY -->
+      <div class="availability">
+        ✅ Open for Internships & Entry-Level Roles
+      </div>
+
+      <!-- CONTACT FORM -->
+      <form class="contact-form" onsubmit="sendEmail(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea
+          id="message"
+          placeholder="Your Message"
+          rows="5"
+          required
+        ></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+
+    <script src="script.js"></script>
+  </body>
+</html>
